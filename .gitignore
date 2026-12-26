@@ -21,3 +21,4 @@ local.properties
 # 报告回填脚本工作目录与调试中间截图
 fill_test_work/
 docs/screenshots/_debug/
+docs/frames/
