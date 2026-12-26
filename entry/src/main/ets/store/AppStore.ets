@@ -84,6 +84,9 @@ export class AppStore {
     }
     try {
       this.pref.putSync(key, JSON.stringify(value));
+      this.pref.flush().catch(() => {
+        // 刷盘结果不阻断界面流程，失败下次变更时重试。
+      });
     } catch (error) {
       // 写入失败不阻断界面流程，下次变更时重试。
     }

@@ -250,6 +250,9 @@ struct Index {
         }
         .tabBar('执行日志')
       }
+      .onChange((index: number) => {
+        this.currentTab = index;
+      })
       .layoutWeight(1)
     }
     .width('100%')
